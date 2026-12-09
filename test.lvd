@@ -1,0 +1,40 @@
+unsigned int counter;
+char tag;
+
+function twice(unsigned int value): unsigned int {
+    unsigned int result = value;
+    result = ++result;
+    return result;
+}
+
+function choose(unsigned int condition, char first, char second): char {
+    return condition ? first : second;
+}
+
+procedure report(unsigned int value, char symbol) {
+    output(value);
+    output(symbol);
+}
+
+procedure main() {
+    unsigned int number;
+    char symbol;
+    unsigned int step;
+    number = 5;
+    symbol = 'A';
+    step = 0;
+    output(number);
+    output(symbol);
+    counter = twice(number);
+    output(counter);
+    counter = gcd(12, 8);
+    output(counter);
+    output(isqrt(81));
+    symbol = choose(number, symbol, 'Z');
+    report(number, symbol);
+    ++step;
+    --step;
+    output(step);
+    tag = symbol;
+    output(tag);
+} 

@@ -1,0 +1,5 @@
+procedure main() {
+    unsigned int value;
+    input(value);
+    output(value);
+}

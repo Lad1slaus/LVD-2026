@@ -1,0 +1,4 @@
+procedure main() {
+    unsigned int unusedVar;
+    output(1);
+}

@@ -1,0 +1,6 @@
+procedure main() {
+    helper();
+}
+procedure helper() {
+    output(1);
+}

@@ -1,0 +1,14 @@
+unsigned int a;
+unsigned int b;
+
+function pick(unsigned int condition): unsigned int {
+    return condition ? ++a : ++b;
+}
+
+procedure main() {
+    a = 0;
+    b = 0;
+    output(pick(1));
+    output(a);
+    output(b);
+}

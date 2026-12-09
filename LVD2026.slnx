@@ -1,0 +1,20 @@
+
+<!--
+  Решение Visual Studio в формате SLNX (XML).
+  Компилятор языка LVD-2026, проект C++20.
+-->
+<Solution>
+  <Configurations>
+    <Platform Name="Win32" />
+  </Configurations>
+  <Folder Name="/Документация/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Тесты/">
+    <File Path="tests\control.lvd" />
+    <File Path="tests\features.lvd" />
+    <File Path="tests\large.lvd" />
+    <File Path="tests\cases.txt" />
+  </Folder>
+  <Project Path="LVD2026\LVD2026.vcxproj" Id="3f1a2b4c-5d6e-4f70-8192-a3b4c5d6e7f8" />
+</Solution>

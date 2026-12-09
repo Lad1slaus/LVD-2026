@@ -1,0 +1,6 @@
+/build/
+/LVD2026.exe
+/.vs/
+*.vcxproj.user
+__pycache__/
+*.pyc

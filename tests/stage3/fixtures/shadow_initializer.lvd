@@ -1,0 +1,6 @@
+unsigned int x = 7;
+
+procedure main() {
+    unsigned int x = x;
+    output(x);
+}

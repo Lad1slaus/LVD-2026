@@ -1,0 +1,6 @@
+procedure main() {
+    char c;
+    c = 'A';
+    ++c;
+    output(c);
+}

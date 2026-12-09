@@ -1,0 +1,448 @@
+unsigned int g0;
+char gc;
+
+function step(unsigned int a): unsigned int {
+    unsigned int t = a;
+    t = ++t;
+    t = t ? (t ? t : 1) : 0;
+    return ~t;
+}
+
+procedure show(unsigned int v, char c) {
+    output(v);
+    output(c);
+}
+
+procedure main() {
+    unsigned int acc;
+    char mark;
+    acc = 0;
+    mark = 'A';
+    g0 = 0;
+    gc = 'B';
+    output(acc);
+    output(mark);
+    output(g0);
+    output(gc);
+    acc = step(acc ? acc : 0);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 1));
+    }
+    acc = step(acc ? acc : 1);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 2));
+    }
+    acc = step(acc ? acc : 2);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 3));
+    }
+    acc = step(acc ? acc : 3);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 4));
+    }
+    acc = step(acc ? acc : 4);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 5));
+    }
+    acc = step(acc ? acc : 5);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 6));
+    }
+    acc = step(acc ? acc : 6);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 7));
+    }
+    acc = step(acc ? acc : 7);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 8));
+    }
+    acc = step(acc ? acc : 8);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 9));
+    }
+    acc = step(acc ? acc : 9);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 10));
+    }
+    acc = step(acc ? acc : 10);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 11));
+    }
+    acc = step(acc ? acc : 11);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 12));
+    }
+    acc = step(acc ? acc : 12);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 13));
+    }
+    acc = step(acc ? acc : 13);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 14));
+    }
+    acc = step(acc ? acc : 14);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 15));
+    }
+    acc = step(acc ? acc : 15);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 16));
+    }
+    acc = step(acc ? acc : 16);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 17));
+    }
+    acc = step(acc ? acc : 17);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 18));
+    }
+    acc = step(acc ? acc : 18);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 19));
+    }
+    acc = step(acc ? acc : 19);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 20));
+    }
+    acc = step(acc ? acc : 20);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 21));
+    }
+    acc = step(acc ? acc : 21);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 22));
+    }
+    acc = step(acc ? acc : 22);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 23));
+    }
+    acc = step(acc ? acc : 23);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 24));
+    }
+    acc = step(acc ? acc : 24);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 25));
+    }
+    acc = step(acc ? acc : 25);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 26));
+    }
+    acc = step(acc ? acc : 26);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 27));
+    }
+    acc = step(acc ? acc : 27);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 28));
+    }
+    acc = step(acc ? acc : 28);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 29));
+    }
+    acc = step(acc ? acc : 29);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 30));
+    }
+    acc = step(acc ? acc : 30);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 31));
+    }
+    acc = step(acc ? acc : 31);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 32));
+    }
+    acc = step(acc ? acc : 32);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 33));
+    }
+    acc = step(acc ? acc : 33);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 34));
+    }
+    acc = step(acc ? acc : 34);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 35));
+    }
+    acc = step(acc ? acc : 35);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 36));
+    }
+    acc = step(acc ? acc : 36);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 37));
+    }
+    acc = step(acc ? acc : 37);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 38));
+    }
+    acc = step(acc ? acc : 38);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 39));
+    }
+    acc = step(acc ? acc : 39);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 40));
+    }
+    acc = step(acc ? acc : 40);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 41));
+    }
+    acc = step(acc ? acc : 41);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 42));
+    }
+    acc = step(acc ? acc : 42);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 43));
+    }
+    acc = step(acc ? acc : 43);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 44));
+    }
+    acc = step(acc ? acc : 44);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 45));
+    }
+    acc = step(acc ? acc : 45);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 46));
+    }
+    acc = step(acc ? acc : 46);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 47));
+    }
+    acc = step(acc ? acc : 47);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 48));
+    }
+    acc = step(acc ? acc : 48);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 49));
+    }
+    acc = step(acc ? acc : 49);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 50));
+    }
+    acc = step(acc ? acc : 50);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 51));
+    }
+    acc = step(acc ? acc : 51);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 52));
+    }
+    acc = step(acc ? acc : 52);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 53));
+    }
+    acc = step(acc ? acc : 53);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 54));
+    }
+    acc = step(acc ? acc : 54);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 55));
+    }
+    acc = step(acc ? acc : 55);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 56));
+    }
+    acc = step(acc ? acc : 56);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 57));
+    }
+    acc = step(acc ? acc : 57);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 58));
+    }
+    acc = step(acc ? acc : 58);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 59));
+    }
+    acc = step(acc ? acc : 59);
+    if (acc) {
+        output(acc);
+        acc = isqrt(acc ? acc : 4);
+    } else {
+        output(gcd(acc ? acc : 2, 60));
+    }
+    show(acc, mark);
+}

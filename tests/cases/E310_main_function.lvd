@@ -1,0 +1,3 @@
+function main(): unsigned int {
+    return 1;
+}

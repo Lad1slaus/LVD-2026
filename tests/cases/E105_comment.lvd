@@ -1,0 +1,5 @@
+unsigned int x;
+/* not closed
+procedure main() {
+    output(x);
+}

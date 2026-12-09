@@ -1,0 +1,46 @@
+unsigned int counter = 5;
+unsigned int seed = gcd(48, 18);
+
+function six(unsigned int a, unsigned int b, unsigned int c, unsigned int d, unsigned int e, unsigned int f): unsigned int {
+    return a ? b ? c : d : e ? f : 0;
+}
+
+function mixed(unsigned int value, char letter): unsigned int {
+    unsigned int local = value;
+    if (local) {
+        ++local;
+    } else {
+        --local;
+    }
+    output(letter);
+    return local ? ~local : isqrt(local);
+}
+
+procedure deep(unsigned int first, unsigned int second, unsigned int third, unsigned int fourth, unsigned int fifth) {
+    output(first);
+    output(second);
+    output(third);
+    output(fourth);
+    output(fifth);
+}
+
+procedure main() {
+    unsigned int result;
+    result = six(1, 0, 7, 8, 9, 10);
+    output(result);
+    result = six(0, 0, 7, 8, 1, 42);
+    output(result);
+    output(seed);
+    output(counter);
+    ++counter;
+    output(counter);
+    {
+        unsigned int counter = 100;
+        output(counter);
+    }
+    output(counter);
+    output(mixed(0, 'Z'));
+    output(mixed(4, 'Q'));
+    deep(1, 2, 3, 4, 5);
+    deep(gcd(12, 8), isqrt(17), ~0, 3, 2);
+}

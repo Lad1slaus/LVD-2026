@@ -1,0 +1,4 @@
+unsigned int x = 4294967296;
+procedure main() {
+    output(x);
+}

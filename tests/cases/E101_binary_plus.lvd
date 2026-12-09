@@ -1,0 +1,4 @@
+unsigned int x;
+procedure main() {
+    x = 1 + 1;
+}

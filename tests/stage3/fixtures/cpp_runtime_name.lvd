@@ -1,0 +1,6 @@
+unsigned int lvdrt = 3;
+
+procedure main() {
+    output(lvdrt);
+    output(isqrt(4));
+}

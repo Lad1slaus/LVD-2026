@@ -1,0 +1,10 @@
+function f(unsigned int a): unsigned int {
+    if (a) {
+        return 1;
+    }
+}
+procedure main() {
+    unsigned int x;
+    x = f(1);
+    output(x);
+}

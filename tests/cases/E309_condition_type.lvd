@@ -1,0 +1,7 @@
+procedure main() {
+    char c;
+    c = 'A';
+    if (c) {
+        output(1);
+    }
+}

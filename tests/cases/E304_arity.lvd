@@ -1,0 +1,8 @@
+function f(unsigned int a): unsigned int {
+    return a;
+}
+procedure main() {
+    unsigned int x;
+    x = f();
+    output(x);
+}

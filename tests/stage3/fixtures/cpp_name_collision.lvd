@@ -1,0 +1,6 @@
+procedure main() {
+    unsigned int class = 1;
+    unsigned int class_ = 2;
+    output(class);
+    output(class_);
+}

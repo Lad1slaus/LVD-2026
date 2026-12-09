@@ -1,0 +1,6 @@
+function f(unsigned int a, char a): unsigned int {
+    return 1;
+}
+procedure main() {
+    output(f(1, 'A'));
+}

@@ -1,0 +1,4 @@
+char c = 'AB';
+procedure main() {
+    output(c);
+}

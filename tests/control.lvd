@@ -1,0 +1,84 @@
+unsigned int globalDefault;                 // Глобальная переменная unsigned int без инициализации.
+char globalMarker;                           // Глобальная переменная char без инициализации.
+
+function selectNonzero(unsigned int first, unsigned int second): unsigned int {
+    return first ? first : second;
+}
+
+function nestedChoice(unsigned int first, unsigned int second, char selected, char fallback): char {
+    return first ? (second ? selected : fallback) : fallback;
+}
+
+function invertAfterStep(unsigned int value): unsigned int {
+    unsigned int temporary = value;
+    temporary = ++temporary;                 // Инкремент внутри выражения.
+    temporary = --temporary;                 // Декремент внутри выражения.
+    return ~temporary;                       // Побитовая инверсия.
+}
+
+function chooseMarker(unsigned int condition, char first, char second): char {
+    return condition ? first : second;
+}
+
+procedure showResult(unsigned int value, char symbol) {
+    output(value);
+    output(symbol);
+}
+
+procedure main() {
+    unsigned int number = 0;
+    unsigned int root;
+    unsigned int divisor;
+    unsigned int selected;
+    unsigned int localDefault;               // По умолчанию получает 0.
+    unsigned int decimalWithZeros = 0007;    // Десятичный литерал с ведущими нулями.
+    char marker = 'L';
+    char localDefaultChar;                   // По умолчанию получает NUL.
+
+    /* Глобальные и локальные переменные без инициализатора.
+       Их нулевые значения задаются правилами LVD-2026. */
+    globalMarker = 'G';
+    localDefaultChar = 'D';
+    output(localDefault);
+    output(globalDefault);
+    output(localDefaultChar);
+    output(globalMarker);
+
+    input(number);
+    input(marker);
+
+    root = isqrt((gcd(number, 0X0C)));       // Вложенный вызов и группировка выражения.
+    divisor = gcd(number, 0xFF);
+    selected = selectNonzero(root, divisor);
+    selected = invertAfterStep(selected);
+    selected = ++selected;
+    selected = --selected;
+
+    ++globalDefault;                         // Отдельная инструкция инкремента.
+    --globalDefault;                         // Отдельная инструкция декремента.
+
+    if (root) {
+        if (number) {                        // Вложенная условная конструкция.
+            output(root);
+        } else {
+            output(0);
+        }
+    }
+
+    if (number) {
+        output(selected);
+    } else {
+        output(0);
+    }
+
+    marker = chooseMarker(number, marker, 'L');
+    marker = nestedChoice(number, root, marker, 'Z');
+    showResult(selected, marker);
+    output(number ? (root ? root : 100) : decimalWithZeros);
+
+    {                                       // Самостоятельный вложенный блок.
+        unsigned int localBlockValue = 0007;
+        output(localBlockValue);
+    }
+}
+// Конец контрольного примера.

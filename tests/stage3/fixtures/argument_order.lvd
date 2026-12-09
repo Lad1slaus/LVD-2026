@@ -1,0 +1,16 @@
+function pair(unsigned int first, unsigned int second): unsigned int {
+    output(first);
+    return second;
+}
+
+procedure printPair(unsigned int first, unsigned int second) {
+    output(first);
+    output(second);
+}
+
+procedure main() {
+    unsigned int x = 0;
+    output(pair(++x, ++x));
+    x = 0;
+    printPair(++x, ++x);
+}

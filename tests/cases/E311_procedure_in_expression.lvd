@@ -1,0 +1,8 @@
+procedure p() {
+    output(1);
+}
+procedure main() {
+    unsigned int x;
+    x = p();
+    output(x);
+}

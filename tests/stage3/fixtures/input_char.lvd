@@ -1,0 +1,5 @@
+procedure main() {
+    char value;
+    input(value);
+    output(value);
+}

@@ -1,0 +1,6 @@
+function f(): unsigned int {
+    return 1;
+}
+procedure main() {
+    f();
+}

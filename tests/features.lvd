@@ -1,0 +1,43 @@
+unsigned int counter;
+char tag;
+
+function mix(unsigned int a, unsigned int b, char first, char second): char {
+    return a ? (b ? first : second) : second;
+}
+
+function pick(unsigned int a): unsigned int {
+    unsigned int local;
+    local = a;
+    local = ++local;
+    local = --local;
+    return ~local;
+}
+
+procedure report(unsigned int v, char c) {
+    output(v);
+    output(c);
+}
+
+procedure main() {
+    unsigned int value;
+    char symbol;
+    unsigned int nested;
+    value = 7;
+    symbol = 'Q';
+    {
+        unsigned int value;
+        value = 9;
+        nested = value;
+        output(nested);
+    }
+    output(value);
+    value = pick(value);
+    symbol = mix(value, 1, symbol, 'R');
+    report(value, symbol);
+    counter = 3;
+    ++counter;
+    output(counter);
+    output(gcd(isqrt(16), 12));
+    tag = symbol;
+    output(tag);
+}

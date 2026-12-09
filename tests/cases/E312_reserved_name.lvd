@@ -1,0 +1,4 @@
+unsigned int gcd;
+procedure main() {
+    output(gcd);
+}

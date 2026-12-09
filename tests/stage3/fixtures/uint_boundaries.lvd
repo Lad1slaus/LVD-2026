@@ -1,0 +1,12 @@
+procedure main() {
+    unsigned int value = 0XFFFFFFFF;
+    output(value);
+    output(++value);
+    output(--value);
+    output(~value);
+    output(isqrt(value));
+    output(gcd(value, 0));
+    output(gcd(0, 0));
+    output(0009);
+    output(' ');
+}
